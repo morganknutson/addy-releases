@@ -3,24 +3,68 @@
     <channel>
         <title>Addy</title>
         <item>
+            <title>0.109</title>
+            <pubDate>Thu, 05 Nov 2026 20:03:57 -0800</pubDate>
+            <sparkle:version>1793936763</sparkle:version>
+            <sparkle:shortVersionString>0.109</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<style>body { font-family: -apple-system, sans-serif; font-size: 13px; line-height: 1.5; padding: 12px; } ul { padding-left: 20px; }</style>
+<h3>What's New in 0.109</h3>
+<ul>
+  <li>Sort JSON keys in CloudKit records and feedback for stable bytes</li>
+  <li>Keep the Tests pane's suite list last and its suite names unique</li>
+  <li>Build the Tests pane's suites a page at a time</li>
+  <li>Stop background refreshes rebuilding unchanged Actions and Memory rows (#177)</li>
+  <li>Keep pages running for agents in a project the user isn't viewing</li>
+  <li>Stop preview.sh starting a second Addy or quitting one unasked</li>
+  <li>Stop treating no checks as green, and let one process own each pipeline</li>
+  <li>Sort menu bar agents without allocating UUID strings (#176)</li>
+  <li>Log Addy's memory footprint and browser tab count in telemetry</li>
+  <li>Stop chat rows clipping text after a hidden chat is shown</li>
+  <li>Clear Swift 6.4 concurrency and capture warnings</li>
+  <li>Check the worktree exists before picking work back up</li>
+  <li>Let agents run the Orchestration board with addy_orchestration</li>
+  <li>Make new chats follow the default model unless a chat profile was chosen</li>
+  <li>Give Codex's app-server every setting Addy controls as a config override</li>
+  <li>Let agents reopen closed chats, and delete chats from the Conversations pane</li>
+  <li>Skip tests that can't pass on the self-hosted runner</li>
+  <li>Run the test suite on pull requests</li>
+  <li>Hang: App Hang in AddyLib.ThemeManager.resolvedAppearance(for:) (#155)</li>
+  <li>Hang: App Hang in swift_release (#136)</li>
+  <li>Stop giving back a build slot a worker has just taken</li>
+  <li>Save streaming chats off the main thread with cached message snapshots (#147)</li>
+  <li>Invalidate activity animation timers when their views are released (#132)</li>
+  <li>Stop browser tab strip refreshes from hanging the main thread (#140)</li>
+  <li>Stop leaking animation timers that slow the main run loop (#135)</li>
+  <li>Hold chat layout work while a chat is out of the window (#154)</li>
+  <li>Keep terminal conversation state in memory and write it off the main thread (#163)</li>
+  <li>Read chat conversations off the main thread when restoring panes (#141)</li>
+  <li>Keep Model Usage cards mounted across timer ticks instead of rebuilding them (#159)</li>
+  <li>Stop re-parsing the thought icon and re-rendering thinking text on row reloads (#170)</li>
+  <li>Build activity card step rows only while the card is expanded (#144)</li>
+  <li>Reload the sidebar once per worktree reconcile instead of per change (#142)</li>
+  <li>Stop main thread waiting on CloudKit batch decoding when applying records (#160)</li>
+  <li>Write the CloudKit sync journal off the main thread (#149)</li>
+  <li>Write browser history off the main thread (#158)</li>
+  <li>Skip measuring pane titles that have no width to compare against (#145)</li>
+  <li>Stop the menu bar tick from formatting whole usage cards (#123)</li>
+  <li>Drop a waiting conflict fix when GitHub stops reporting the conflict</li>
+  <li>Stop one merge from sending every open pull request back to workers</li>
+  <li>Stop touching the filesystem for folder locations on every remote poll (#161)</li>
+</ul>
+]]></description>
+            <enclosure url="https://morganknutson.github.io/addy-releases/builds/Addy-0.109.zip" length="69050387" type="application/octet-stream" sparkle:edSignature="rehnkhRzoqEFIrp6TJoiHHyS13S9or85HNKF7pjS2JhoQFRdCW/rT2F2wBJEZIjgkPYzSGeL7wt6ryVu/VcODg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://morganknutson.github.io/addy-releases/builds/Addy1793936763-1793353696.delta" sparkle:deltaFrom="1793353696" length="14079450" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="q3hbWmHM9aU7pktczxvDVLC+U/G6uCUVvYwDzM/PIrmju7I5D5PsFA3i+9dC/RlPtBhWDu96xy8KGwonCUQ2CQ=="/>
+                <enclosure url="https://morganknutson.github.io/addy-releases/builds/Addy1793936763-1793342352.delta" sparkle:deltaFrom="1793342352" length="14046926" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="z+gpjHw28rtAYUTkfM6CuEDXd4oaSXxbhhxKtcccjyHYLUrqkWOXkUzhkyWiSXNlVKK1FkchUM6/hYSJjOWdBQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.108</title>
             <pubDate>Fri, 30 Oct 2026 03:05:39 -0700</pubDate>
             <sparkle:version>1793353696</sparkle:version>
             <sparkle:shortVersionString>0.108</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<style>
-  body { font-family: -apple-system, sans-serif; font-size: 13px; line-height: 1.5; padding: 12px; }
-  h3 { margin: 0 0 8px; font-size: 14px; }
-  h2 { margin: 0 0 8px; font-size: 12px; }
-  ul { margin: 4px 0; padding-left: 20px; }
-  li { margin: 2px 0; }
-</style>
-<h3>What's New</h3>
-<h2>Improvements</h2>
-<ul>
-<li>Voice input and the agent link plug (the plug button in agent pane headers that links two agents) are now off by default, and this release turns both off once for existing users too. To use them again, turn on &quot;Enable voice input&quot; in Settings → Voice or the &quot;Agent link plug&quot; toggle, and Addy will keep your choice.</li>
-</ul>
-]]></description>
             <enclosure url="https://morganknutson.github.io/addy-releases/builds/Addy-0.108.zip" length="67191861" type="application/octet-stream" sparkle:edSignature="0C0C6jaZBQY45VkKhyWtDzEU/MfUTk5vbroVgB4tqFpb8u7X1W4x3ASsU6enVZXpG5MY6esu0Ts8N5n3eMOWCw=="/>
             <sparkle:deltas>
                 <enclosure url="https://morganknutson.github.io/addy-releases/builds/Addy1793353696-1793342352.delta" sparkle:deltaFrom="1793342352" length="3834454" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="CRWnDDWz08/cWEt8u63az5KdiK6qk3Ds4/qxcCZAb/Oh2ndalAYTHmFd2yRAV31ywSitt1hm5SElNlpLy2zuDQ=="/>
@@ -37,18 +81,6 @@
             <sparkle:deltas>
                 <enclosure url="https://morganknutson.github.io/addy-releases/builds/Addy1793342352-1793048424.delta" sparkle:deltaFrom="1793048424" length="9747894" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="mQnzkose7JKLJKqICdnbhPNJU2orFBr+IhFcTWgDt/Eud4ZoJmi5MNOFk5/CGNs1o2QLNh4w7fsdDD9s8/oJBQ=="/>
                 <enclosure url="https://morganknutson.github.io/addy-releases/builds/Addy1793342352-1793042136.delta" sparkle:deltaFrom="1793042136" length="9877994" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="OniKrfMJy2SscTH8EiV8sscjDkHsRcGi3VwpmJKUSsUQVf52qjUaLsXgLremSLBAVbn9YsF6bdXFYuxbAUlzAg=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.106</title>
-            <pubDate>Mon, 26 Oct 2026 14:17:53 -0700</pubDate>
-            <sparkle:version>1793048424</sparkle:version>
-            <sparkle:shortVersionString>0.106</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://morganknutson.github.io/addy-releases/builds/Addy-0.106.zip" length="66926030" type="application/octet-stream" sparkle:edSignature="3D0WtsoUJwDrha8sMmg4zZH8SRUgHx7xbCEvQsdVzKhWFuJaP2LCjzBtkfLI+z2bDd4mrasCLtjI0qWuQj0SCg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://morganknutson.github.io/addy-releases/builds/Addy1793048424-1793042136.delta" sparkle:deltaFrom="1793042136" length="6655534" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="UE1nlCQrfJbKmTu7rkfp1MoS+YdI79skQPPdQlkE/Koz9POaDFvpBZKTOIRImPLx9OUY5+UDGkOboQedsfPkDg=="/>
-                <enclosure url="https://morganknutson.github.io/addy-releases/builds/Addy1793048424-1792998011.delta" sparkle:deltaFrom="1792998011" length="7560234" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="rFG80XemRBYrkYUC/8ej+ApvswnxZylDssB1o2ga+bDH/WCYhQXfSj4UHpvJroE3XNSI5qqr8WdCWnB4f0KDDw=="/>
             </sparkle:deltas>
         </item>
         <item>

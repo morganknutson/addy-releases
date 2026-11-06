@@ -1,0 +1,44 @@
+<style>body { font-family: -apple-system, sans-serif; font-size: 13px; line-height: 1.5; padding: 12px; } ul { padding-left: 20px; }</style>
+<h3>What's New in 0.109</h3>
+<ul>
+  <li>Sort JSON keys in CloudKit records and feedback for stable bytes</li>
+  <li>Keep the Tests pane's suite list last and its suite names unique</li>
+  <li>Build the Tests pane's suites a page at a time</li>
+  <li>Stop background refreshes rebuilding unchanged Actions and Memory rows (#177)</li>
+  <li>Keep pages running for agents in a project the user isn't viewing</li>
+  <li>Stop preview.sh starting a second Addy or quitting one unasked</li>
+  <li>Stop treating no checks as green, and let one process own each pipeline</li>
+  <li>Sort menu bar agents without allocating UUID strings (#176)</li>
+  <li>Log Addy's memory footprint and browser tab count in telemetry</li>
+  <li>Stop chat rows clipping text after a hidden chat is shown</li>
+  <li>Clear Swift 6.4 concurrency and capture warnings</li>
+  <li>Check the worktree exists before picking work back up</li>
+  <li>Let agents run the Orchestration board with addy_orchestration</li>
+  <li>Make new chats follow the default model unless a chat profile was chosen</li>
+  <li>Give Codex's app-server every setting Addy controls as a config override</li>
+  <li>Let agents reopen closed chats, and delete chats from the Conversations pane</li>
+  <li>Skip tests that can't pass on the self-hosted runner</li>
+  <li>Run the test suite on pull requests</li>
+  <li>Hang: App Hang in AddyLib.ThemeManager.resolvedAppearance(for:) (#155)</li>
+  <li>Hang: App Hang in swift_release (#136)</li>
+  <li>Stop giving back a build slot a worker has just taken</li>
+  <li>Save streaming chats off the main thread with cached message snapshots (#147)</li>
+  <li>Invalidate activity animation timers when their views are released (#132)</li>
+  <li>Stop browser tab strip refreshes from hanging the main thread (#140)</li>
+  <li>Stop leaking animation timers that slow the main run loop (#135)</li>
+  <li>Hold chat layout work while a chat is out of the window (#154)</li>
+  <li>Keep terminal conversation state in memory and write it off the main thread (#163)</li>
+  <li>Read chat conversations off the main thread when restoring panes (#141)</li>
+  <li>Keep Model Usage cards mounted across timer ticks instead of rebuilding them (#159)</li>
+  <li>Stop re-parsing the thought icon and re-rendering thinking text on row reloads (#170)</li>
+  <li>Build activity card step rows only while the card is expanded (#144)</li>
+  <li>Reload the sidebar once per worktree reconcile instead of per change (#142)</li>
+  <li>Stop main thread waiting on CloudKit batch decoding when applying records (#160)</li>
+  <li>Write the CloudKit sync journal off the main thread (#149)</li>
+  <li>Write browser history off the main thread (#158)</li>
+  <li>Skip measuring pane titles that have no width to compare against (#145)</li>
+  <li>Stop the menu bar tick from formatting whole usage cards (#123)</li>
+  <li>Drop a waiting conflict fix when GitHub stops reporting the conflict</li>
+  <li>Stop one merge from sending every open pull request back to workers</li>
+  <li>Stop touching the filesystem for folder locations on every remote poll (#161)</li>
+</ul>
