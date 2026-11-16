@@ -1,0 +1,44 @@
+<style>
+  body { font-family: -apple-system, sans-serif; font-size: 13px; line-height: 1.5; padding: 12px; }
+  h3 { margin: 0 0 8px; font-size: 14px; }
+  h2 { margin: 0 0 8px; font-size: 12px; }
+  ul { margin: 4px 0; padding-left: 20px; }
+  li { margin: 2px 0; }
+</style>
+<h3>What's New</h3>
+<h2>Improvements</h2>
+<ul>
+<li>Command panes started by agents (such as run_command) are now labeled as commands instead of &quot;Sub-agent&quot;. Their footer shows elapsed time and how long the output has been silent.</li>
+<li>Browser tabs opened by an agent now close when that agent finishes or terminates, including sub-agents. Tabs you open or choose yourself are kept.</li>
+<li>Hidden browser tabs are now capped, and a tab that unloads releases its memory.</li>
+</ul>
+<h2>Bug Fixes</h2>
+<ul>
+<li>Fixed multiple app freezes and hangs</li>
+<li>Reloading the file explorer after file changes.</li>
+<li>Saving pane layouts and syncing them to iCloud.</li>
+<li>Pane header action buttons.</li>
+<li>Chat layout while the chat window is hidden or covered.</li>
+<li>Menu bar and remote activity updates on long chats.</li>
+<li>Live activity text.</li>
+<li>Watching folders for file changes.</li>
+<li>Cleaning up stale iCloud asset files.</li>
+<li>Launching terminal shells and resolving project bookmarks.</li>
+<li>Build status updates over long terminal scrollback.</li>
+<li>Browser console errors.</li>
+<li>Creating many worktrees at once.</li>
+<li>Clearing chat pane links while saves are queued.</li>
+<li>Opening browser tabs.</li>
+<li>Fixed finite command failures being misreported. Piped commands such as failing-cmd | tail now report the failure, and exit codes no longer show as 256 instead of 1.</li>
+<li>Fixed two pipeline work items scheduled together being given the same worktree slot, which mixed their commits into one pull request.</li>
+<li>Fixed a declined nearby remote pairing still being able to send terminal input.</li>
+<li>Fixed a chat session whose CLI isn&#x27;t installed, or whose folder is missing, being restarted every second and adding an error card each time.</li>
+<li>Fixed removing a worktree force-deleting its branch even when the branch had commits that were never pushed.</li>
+<li>Fixed agent work tools failing in projects whose repository scope is &quot;project only&quot; when no repository path was passed.</li>
+<li>Fixed panes closed by their owner (an accepted sub-agent, an agent-spawned terminal, or a server) staying parked with the process still running. The pane you last closed can still be reopened.</li>
+<li>Fixed long branch names in the workspace header wrapping and running under the header controls. They now stay on one line and truncate, with the full name in the tooltip.</li>
+<li>Fixed browser popups from your clicks being tied to an agent, so pages you open are no longer treated as the agent&#x27;s.</li>
+<li>Fixed run_command output not always being returned to the agent.</li>
+<li>Fixed long builds that were still producing output being treated as stalled.</li>
+<li>Fixed sidebar rows staying highlighted after a reveal dropped them from the selection.</li>
+</ul>
