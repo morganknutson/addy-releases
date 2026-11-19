@@ -3,10 +3,10 @@
     <channel>
         <title>Addy</title>
         <item>
-            <title>0.110</title>
-            <pubDate>Sun, 15 Nov 2026 22:35:18 -0800</pubDate>
-            <sparkle:version>1794809808</sparkle:version>
-            <sparkle:shortVersionString>0.110</sparkle:shortVersionString>
+            <title>0.111</title>
+            <pubDate>Thu, 19 Nov 2026 10:18:18 -0800</pubDate>
+            <sparkle:version>1795111199</sparkle:version>
+            <sparkle:shortVersionString>0.111</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<style>
   body { font-family: -apple-system, sans-serif; font-size: 13px; line-height: 1.5; padding: 12px; }
@@ -16,43 +16,39 @@
   li { margin: 2px 0; }
 </style>
 <h3>What's New</h3>
+<h2>New Features</h2>
+<ul>
+<li>A new setting, Settings → Behavior → &quot;Move agent to new worktree when it creates one&quot;, controls whether a chat agent moves into a worktree it creates. When it&#x27;s off, the agent stays in its current chat and makes the changes in the new worktree&#x27;s folder. The setting is on by default and syncs over iCloud.</li>
+<li>An agent working in a worktree can now create another worktree. Addy makes it a sibling worktree off the root project instead of refusing the request.</li>
+</ul>
 <h2>Improvements</h2>
 <ul>
-<li>Command panes started by agents (such as run_command) are now labeled as commands instead of &quot;Sub-agent&quot;. Their footer shows elapsed time and how long the output has been silent.</li>
-<li>Browser tabs opened by an agent now close when that agent finishes or terminates, including sub-agents. Tabs you open or choose yourself are kept.</li>
-<li>Hidden browser tabs are now capped, and a tab that unloads releases its memory.</li>
+<li>When a sub-agent opens, it joins a new column next to its parent agent. Panes you&#x27;ve already arranged stay where you put them, and Addy no longer regroups older layouts when you restore them.</li>
+<li>Sub-agent panes now behave like other chat panes and can no longer be collapsed to their header bar.</li>
+<li>Loading spinners, bouncing dots and waveform animations stop running while they&#x27;re off screen, which saves CPU while agents work in the background.</li>
 </ul>
 <h2>Bug Fixes</h2>
 <ul>
-<li>Fixed multiple app freezes and hangs</li>
-<li>Reloading the file explorer after file changes.</li>
-<li>Saving pane layouts and syncing them to iCloud.</li>
-<li>Pane header action buttons.</li>
-<li>Chat layout while the chat window is hidden or covered.</li>
-<li>Menu bar and remote activity updates on long chats.</li>
-<li>Live activity text.</li>
-<li>Watching folders for file changes.</li>
-<li>Cleaning up stale iCloud asset files.</li>
-<li>Launching terminal shells and resolving project bookmarks.</li>
-<li>Build status updates over long terminal scrollback.</li>
-<li>Browser console errors.</li>
-<li>Creating many worktrees at once.</li>
-<li>Clearing chat pane links while saves are queued.</li>
-<li>Opening browser tabs.</li>
-<li>Fixed finite command failures being misreported. Piped commands such as failing-cmd | tail now report the failure, and exit codes no longer show as 256 instead of 1.</li>
-<li>Fixed two pipeline work items scheduled together being given the same worktree slot, which mixed their commits into one pull request.</li>
-<li>Fixed a declined nearby remote pairing still being able to send terminal input.</li>
-<li>Fixed a chat session whose CLI isn&#x27;t installed, or whose folder is missing, being restarted every second and adding an error card each time.</li>
-<li>Fixed removing a worktree force-deleting its branch even when the branch had commits that were never pushed.</li>
-<li>Fixed agent work tools failing in projects whose repository scope is &quot;project only&quot; when no repository path was passed.</li>
-<li>Fixed panes closed by their owner (an accepted sub-agent, an agent-spawned terminal, or a server) staying parked with the process still running. The pane you last closed can still be reopened.</li>
-<li>Fixed long branch names in the workspace header wrapping and running under the header controls. They now stay on one line and truncate, with the full name in the tooltip.</li>
-<li>Fixed browser popups from your clicks being tied to an agent, so pages you open are no longer treated as the agent&#x27;s.</li>
-<li>Fixed run_command output not always being returned to the agent.</li>
-<li>Fixed long builds that were still producing output being treated as stalled.</li>
-<li>Fixed sidebar rows staying highlighted after a reveal dropped them from the selection.</li>
+<li>Fixed hangs in long chat transcripts.</li>
+<li>Fixed hangs with busy or long-running pipelines and large boards. The orchestration board refreshes less often during bursts of activity, and picking up new work or recording results no longer stalls the app.</li>
+<li>Fixed hangs from the menu bar icon and dropdown, including when a large work history had built up or the system was under memory pressure.</li>
+<li>Fixed hangs caused by iPhone Live Activity updates, including with very long sub-agent turns.</li>
+<li>Fixed a hang of up to a couple of seconds at launch on a cold boot.</li>
+<li>Fixed a case where an agent that asked to move into a new worktree never moved. The move is now retried as soon as the agent, its sub-agents or its helpers finish.</li>
 </ul>
 ]]></description>
+            <enclosure url="https://morganknutson.github.io/addy-releases/builds/Addy-0.111.zip" length="69258178" type="application/octet-stream" sparkle:edSignature="QR8UWiSNwCLR+gFD9hrtnY6UU9YGm3H3qFuJ5VkW9kANv/ElTceXZK+3+w3hzzbLQByG7SDCMPyPBp2lySoXDA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://morganknutson.github.io/addy-releases/builds/Addy1795111199-1794809808.delta" sparkle:deltaFrom="1794809808" length="8467278" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="TF1q1lvI+2el1w5fRl+RkKyVqahcDLlhI8CJAsE35Ee90WzOAzCMhb3CmJ/iYDXdWOjEu18MmGwyf8r/w+V/CA=="/>
+                <enclosure url="https://morganknutson.github.io/addy-releases/builds/Addy1795111199-1793936763.delta" sparkle:deltaFrom="1793936763" length="11009454" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="J6yz0vNY8p/kF38lSjMINmN/aQyKPn2aKHS0rVM7Pv1SRaVtY7I2jGYLm/6oz/+CMzxx3PiOTlk22NFCA0pvDA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>0.110</title>
+            <pubDate>Sun, 15 Nov 2026 22:35:18 -0800</pubDate>
+            <sparkle:version>1794809808</sparkle:version>
+            <sparkle:shortVersionString>0.110</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://morganknutson.github.io/addy-releases/builds/Addy-0.110.zip" length="69235131" type="application/octet-stream" sparkle:edSignature="QVLDaZVmDkeisGFzXX+Gr2l1VkIPBaVJJ4VDE82NugWDqCwWFd1wf6L21x+q/jbJvfKcRzcT4jOcqO8fvGwmCg=="/>
             <sparkle:deltas>
                 <enclosure url="https://morganknutson.github.io/addy-releases/builds/Addy1794809808-1793936763.delta" sparkle:deltaFrom="1793936763" length="10622946" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="QWVOr2L1AlJaOA08JZioYIwaNisgV/ckK6qGoOHo3u8ZUGlW6ZuoQxAqrfQUA/NmekOk1EjPoATqfAMSs80eBQ=="/>
@@ -69,18 +65,6 @@
             <sparkle:deltas>
                 <enclosure url="https://morganknutson.github.io/addy-releases/builds/Addy1793936763-1793353696.delta" sparkle:deltaFrom="1793353696" length="14079450" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="q3hbWmHM9aU7pktczxvDVLC+U/G6uCUVvYwDzM/PIrmju7I5D5PsFA3i+9dC/RlPtBhWDu96xy8KGwonCUQ2CQ=="/>
                 <enclosure url="https://morganknutson.github.io/addy-releases/builds/Addy1793936763-1793342352.delta" sparkle:deltaFrom="1793342352" length="14046926" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="z+gpjHw28rtAYUTkfM6CuEDXd4oaSXxbhhxKtcccjyHYLUrqkWOXkUzhkyWiSXNlVKK1FkchUM6/hYSJjOWdBQ=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.108</title>
-            <pubDate>Fri, 30 Oct 2026 03:05:39 -0700</pubDate>
-            <sparkle:version>1793353696</sparkle:version>
-            <sparkle:shortVersionString>0.108</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://morganknutson.github.io/addy-releases/builds/Addy-0.108.zip" length="67191861" type="application/octet-stream" sparkle:edSignature="0C0C6jaZBQY45VkKhyWtDzEU/MfUTk5vbroVgB4tqFpb8u7X1W4x3ASsU6enVZXpG5MY6esu0Ts8N5n3eMOWCw=="/>
-            <sparkle:deltas>
-                <enclosure url="https://morganknutson.github.io/addy-releases/builds/Addy1793353696-1793342352.delta" sparkle:deltaFrom="1793342352" length="3834454" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="CRWnDDWz08/cWEt8u63az5KdiK6qk3Ds4/qxcCZAb/Oh2ndalAYTHmFd2yRAV31ywSitt1hm5SElNlpLy2zuDQ=="/>
-                <enclosure url="https://morganknutson.github.io/addy-releases/builds/Addy1793353696-1793048424.delta" sparkle:deltaFrom="1793048424" length="9891238" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="OYwOB87Clq7pip4cNGNyGOFofkScv6peOosUKgieeRM93dIlg8EuUUR9GqhZUGnaXTDDEHCl/LPblRs7MfnvCw=="/>
             </sparkle:deltas>
         </item>
         <item>
