@@ -3,40 +3,47 @@
     <channel>
         <title>Addy</title>
         <item>
+            <title>0.112</title>
+            <pubDate>Thu, 19 Nov 2026 14:27:40 -0800</pubDate>
+            <sparkle:version>1795126172</sparkle:version>
+            <sparkle:shortVersionString>0.112</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<style>body { font-family: -apple-system, sans-serif; font-size: 13px; line-height: 1.5; padding: 12px; } ul { padding-left: 20px; }</style>
+<h3>What's New in 0.112</h3>
+<ul>
+  <li>Warm the font registry off the main thread at launch</li>
+  <li>Add setting to control moving agents into new worktrees</li>
+  <li>Build the menu bar's focused pipeline rows by index in one pass</li>
+  <li>Index active work items by source so pickup doesn't rescan the board per candidate</li>
+  <li>Skip whole work item comparison when a transition carries effects</li>
+  <li>Read project names from a cached sidebar index in the menu bar agent poll</li>
+  <li>Cache pipeline activity counts so the menu bar icon tick never walks work items</li>
+  <li>Count other pipelines' rows in one pass in the menu bar dropdown</li>
+  <li>Summarize the outcome ledger in one pass instead of rescanning per row</li>
+  <li>Skip deep item comparison when the reducer reports no change</li>
+  <li>Keep each chat cell's measurement width instead of re-adding it per pass</li>
+  <li>Coalesce orchestration board refreshes and leave unchanged Done alone</li>
+  <li>Group the orchestration board without copying every work item</li>
+  <li>Count pipeline work for the menu bar icon without building the snapshot</li>
+  <li>Poll only unfinished pipeline items from the menu bar</li>
+  <li>Give the multi-repo status refresh test time to finish on a busy CI runner</li>
+  <li>Skip the Live Activity scan when no phone can see it</li>
+  <li>Skip and bound the Live Activity scan to stop main-thread hang</li>
+  <li>Skip timer-driven animation steps nobody can see</li>
+</ul>
+]]></description>
+            <enclosure url="https://morganknutson.github.io/addy-releases/builds/Addy-0.112.zip" length="69256523" type="application/octet-stream" sparkle:edSignature="j3Y21ggpHi68UPYdLxaPoWbFFyHWVq+NDbiTru6LuUnXJnRzD2EycNKTg+NZ2jxvuLfC2V3VODKHuCenTWw/Bw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://morganknutson.github.io/addy-releases/builds/Addy1795126172-1795111199.delta" sparkle:deltaFrom="1795111199" length="3209346" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="zdTjUag02CSnwioz09rjISzhTJcAwpGvwltYPVeydkxI8HPhYlCaRcRf71ZRohqkiXXnClRMt05G6HE2LTFfBQ=="/>
+                <enclosure url="https://morganknutson.github.io/addy-releases/builds/Addy1795126172-1794809808.delta" sparkle:deltaFrom="1794809808" length="8583934" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="LWpO6tB+aP44L59Uu8xa9SdxwgBi2Swu+OB7fXkZSyZSaJS6mQZXlfvsF6B+N9EgDgyJLqrr5GjDvLi/jXcaAw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.111</title>
             <pubDate>Thu, 19 Nov 2026 10:18:18 -0800</pubDate>
             <sparkle:version>1795111199</sparkle:version>
             <sparkle:shortVersionString>0.111</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<style>
-  body { font-family: -apple-system, sans-serif; font-size: 13px; line-height: 1.5; padding: 12px; }
-  h3 { margin: 0 0 8px; font-size: 14px; }
-  h2 { margin: 0 0 8px; font-size: 12px; }
-  ul { margin: 4px 0; padding-left: 20px; }
-  li { margin: 2px 0; }
-</style>
-<h3>What's New</h3>
-<h2>New Features</h2>
-<ul>
-<li>A new setting, Settings → Behavior → &quot;Move agent to new worktree when it creates one&quot;, controls whether a chat agent moves into a worktree it creates. When it&#x27;s off, the agent stays in its current chat and makes the changes in the new worktree&#x27;s folder. The setting is on by default and syncs over iCloud.</li>
-<li>An agent working in a worktree can now create another worktree. Addy makes it a sibling worktree off the root project instead of refusing the request.</li>
-</ul>
-<h2>Improvements</h2>
-<ul>
-<li>When a sub-agent opens, it joins a new column next to its parent agent. Panes you&#x27;ve already arranged stay where you put them, and Addy no longer regroups older layouts when you restore them.</li>
-<li>Sub-agent panes now behave like other chat panes and can no longer be collapsed to their header bar.</li>
-<li>Loading spinners, bouncing dots and waveform animations stop running while they&#x27;re off screen, which saves CPU while agents work in the background.</li>
-</ul>
-<h2>Bug Fixes</h2>
-<ul>
-<li>Fixed hangs in long chat transcripts.</li>
-<li>Fixed hangs with busy or long-running pipelines and large boards. The orchestration board refreshes less often during bursts of activity, and picking up new work or recording results no longer stalls the app.</li>
-<li>Fixed hangs from the menu bar icon and dropdown, including when a large work history had built up or the system was under memory pressure.</li>
-<li>Fixed hangs caused by iPhone Live Activity updates, including with very long sub-agent turns.</li>
-<li>Fixed a hang of up to a couple of seconds at launch on a cold boot.</li>
-<li>Fixed a case where an agent that asked to move into a new worktree never moved. The move is now retried as soon as the agent, its sub-agents or its helpers finish.</li>
-</ul>
-]]></description>
             <enclosure url="https://morganknutson.github.io/addy-releases/builds/Addy-0.111.zip" length="69258178" type="application/octet-stream" sparkle:edSignature="QR8UWiSNwCLR+gFD9hrtnY6UU9YGm3H3qFuJ5VkW9kANv/ElTceXZK+3+w3hzzbLQByG7SDCMPyPBp2lySoXDA=="/>
             <sparkle:deltas>
                 <enclosure url="https://morganknutson.github.io/addy-releases/builds/Addy1795111199-1794809808.delta" sparkle:deltaFrom="1794809808" length="8467278" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="TF1q1lvI+2el1w5fRl+RkKyVqahcDLlhI8CJAsE35Ee90WzOAzCMhb3CmJ/iYDXdWOjEu18MmGwyf8r/w+V/CA=="/>
@@ -53,18 +60,6 @@
             <sparkle:deltas>
                 <enclosure url="https://morganknutson.github.io/addy-releases/builds/Addy1794809808-1793936763.delta" sparkle:deltaFrom="1793936763" length="10622946" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="QWVOr2L1AlJaOA08JZioYIwaNisgV/ckK6qGoOHo3u8ZUGlW6ZuoQxAqrfQUA/NmekOk1EjPoATqfAMSs80eBQ=="/>
                 <enclosure url="https://morganknutson.github.io/addy-releases/builds/Addy1794809808-1793353696.delta" sparkle:deltaFrom="1793353696" length="14808506" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="PXDv83cZOSQoitA5A9UMN1ta13xOdik78RbPFE2rBykXti1jGVFkg1Qm61zgymbX/phe0uDChjXWT2RZcKDoAA=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.109</title>
-            <pubDate>Thu, 05 Nov 2026 20:03:57 -0800</pubDate>
-            <sparkle:version>1793936763</sparkle:version>
-            <sparkle:shortVersionString>0.109</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://morganknutson.github.io/addy-releases/builds/Addy-0.109.zip" length="69050387" type="application/octet-stream" sparkle:edSignature="rehnkhRzoqEFIrp6TJoiHHyS13S9or85HNKF7pjS2JhoQFRdCW/rT2F2wBJEZIjgkPYzSGeL7wt6ryVu/VcODg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://morganknutson.github.io/addy-releases/builds/Addy1793936763-1793353696.delta" sparkle:deltaFrom="1793353696" length="14079450" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="q3hbWmHM9aU7pktczxvDVLC+U/G6uCUVvYwDzM/PIrmju7I5D5PsFA3i+9dC/RlPtBhWDu96xy8KGwonCUQ2CQ=="/>
-                <enclosure url="https://morganknutson.github.io/addy-releases/builds/Addy1793936763-1793342352.delta" sparkle:deltaFrom="1793342352" length="14046926" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="z+gpjHw28rtAYUTkfM6CuEDXd4oaSXxbhhxKtcccjyHYLUrqkWOXkUzhkyWiSXNlVKK1FkchUM6/hYSJjOWdBQ=="/>
             </sparkle:deltas>
         </item>
         <item>

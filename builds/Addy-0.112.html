@@ -1,0 +1,23 @@
+<style>body { font-family: -apple-system, sans-serif; font-size: 13px; line-height: 1.5; padding: 12px; } ul { padding-left: 20px; }</style>
+<h3>What's New in 0.112</h3>
+<ul>
+  <li>Warm the font registry off the main thread at launch</li>
+  <li>Add setting to control moving agents into new worktrees</li>
+  <li>Build the menu bar's focused pipeline rows by index in one pass</li>
+  <li>Index active work items by source so pickup doesn't rescan the board per candidate</li>
+  <li>Skip whole work item comparison when a transition carries effects</li>
+  <li>Read project names from a cached sidebar index in the menu bar agent poll</li>
+  <li>Cache pipeline activity counts so the menu bar icon tick never walks work items</li>
+  <li>Count other pipelines' rows in one pass in the menu bar dropdown</li>
+  <li>Summarize the outcome ledger in one pass instead of rescanning per row</li>
+  <li>Skip deep item comparison when the reducer reports no change</li>
+  <li>Keep each chat cell's measurement width instead of re-adding it per pass</li>
+  <li>Coalesce orchestration board refreshes and leave unchanged Done alone</li>
+  <li>Group the orchestration board without copying every work item</li>
+  <li>Count pipeline work for the menu bar icon without building the snapshot</li>
+  <li>Poll only unfinished pipeline items from the menu bar</li>
+  <li>Give the multi-repo status refresh test time to finish on a busy CI runner</li>
+  <li>Skip the Live Activity scan when no phone can see it</li>
+  <li>Skip and bound the Live Activity scan to stop main-thread hang</li>
+  <li>Skip timer-driven animation steps nobody can see</li>
+</ul>
