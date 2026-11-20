@@ -3,35 +3,43 @@
     <channel>
         <title>Addy</title>
         <item>
+            <title>0.113</title>
+            <pubDate>Fri, 20 Nov 2026 14:13:13 -0800</pubDate>
+            <sparkle:version>1795211697</sparkle:version>
+            <sparkle:shortVersionString>0.113</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<style>
+  body { font-family: -apple-system, sans-serif; font-size: 13px; line-height: 1.5; padding: 12px; }
+  h3 { margin: 0 0 8px; font-size: 14px; }
+  h2 { margin: 0 0 8px; font-size: 12px; }
+  ul { margin: 4px 0; padding-left: 20px; }
+  li { margin: 2px 0; }
+</style>
+<h3>What's New</h3>
+<h2>New Features</h2>
+<ul>
+<li>Review PR… now starts an agent in the new worktree that reads the PR, works out how to run the project, and shows you the changed behavior. For a web app it opens the changed page and checks for console errors. For a native app it builds and launches it, and for a library, CLI or backend change it runs the relevant tests or commands. It then sends a short summary of what it ran, where to look and anything risky, and it won&#x27;t edit, commit, push or comment on the PR unless you ask.</li>
+</ul>
+<h2>Bug Fixes</h2>
+<ul>
+<li>Fixed a crash when the disk is full. Logging now pauses until there is free space again, and the app keeps running.</li>
+<li>Fixed a hang when saving long chat conversations.</li>
+<li>Fixed iCloud sync leaving temporary copies of chat attachments on disk, which could fill gigabytes with large chats. Large uploads also get more time to finish, so a slow upload no longer starts a second copy of the same data.</li>
+<li>Fixed a rare iCloud sync bug where starting a new upload of a record could delete the files of an upload still in progress.</li>
+</ul>
+]]></description>
+            <enclosure url="https://morganknutson.github.io/addy-releases/builds/Addy-0.113.zip" length="69283668" type="application/octet-stream" sparkle:edSignature="/w+/1BkwTdG8ZWVuIQDYsH/8OKg1vLEzQDo1Vtv5RvZLYccOwcGBfTzQgKTRvDNWGR2PDKOJLye4WWNrRjLUDQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://morganknutson.github.io/addy-releases/builds/Addy1795211697-1795126172.delta" sparkle:deltaFrom="1795126172" length="7355066" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="RNrf1yQSe7xVfu8xChBdMt1biDnp3GDMQJ4tBnyN6Co7LAsU5IQN76FHdFDdJLjlf1yF/+couRgklPacFpGfCg=="/>
+                <enclosure url="https://morganknutson.github.io/addy-releases/builds/Addy1795211697-1795111199.delta" sparkle:deltaFrom="1795111199" length="7397290" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="myIlARwVVuzy9C4rOxZMc6yivnzCKoAoar4PqF0pozMpJHgpXyJ3CzY5jP7gOzmqlsb6d/bNpCfBD66vNWe9Aw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.112</title>
             <pubDate>Thu, 19 Nov 2026 14:27:40 -0800</pubDate>
             <sparkle:version>1795126172</sparkle:version>
             <sparkle:shortVersionString>0.112</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<style>body { font-family: -apple-system, sans-serif; font-size: 13px; line-height: 1.5; padding: 12px; } ul { padding-left: 20px; }</style>
-<h3>What's New in 0.112</h3>
-<ul>
-  <li>Warm the font registry off the main thread at launch</li>
-  <li>Add setting to control moving agents into new worktrees</li>
-  <li>Build the menu bar's focused pipeline rows by index in one pass</li>
-  <li>Index active work items by source so pickup doesn't rescan the board per candidate</li>
-  <li>Skip whole work item comparison when a transition carries effects</li>
-  <li>Read project names from a cached sidebar index in the menu bar agent poll</li>
-  <li>Cache pipeline activity counts so the menu bar icon tick never walks work items</li>
-  <li>Count other pipelines' rows in one pass in the menu bar dropdown</li>
-  <li>Summarize the outcome ledger in one pass instead of rescanning per row</li>
-  <li>Skip deep item comparison when the reducer reports no change</li>
-  <li>Keep each chat cell's measurement width instead of re-adding it per pass</li>
-  <li>Coalesce orchestration board refreshes and leave unchanged Done alone</li>
-  <li>Group the orchestration board without copying every work item</li>
-  <li>Count pipeline work for the menu bar icon without building the snapshot</li>
-  <li>Poll only unfinished pipeline items from the menu bar</li>
-  <li>Give the multi-repo status refresh test time to finish on a busy CI runner</li>
-  <li>Skip the Live Activity scan when no phone can see it</li>
-  <li>Skip and bound the Live Activity scan to stop main-thread hang</li>
-  <li>Skip timer-driven animation steps nobody can see</li>
-</ul>
-]]></description>
             <enclosure url="https://morganknutson.github.io/addy-releases/builds/Addy-0.112.zip" length="69256523" type="application/octet-stream" sparkle:edSignature="j3Y21ggpHi68UPYdLxaPoWbFFyHWVq+NDbiTru6LuUnXJnRzD2EycNKTg+NZ2jxvuLfC2V3VODKHuCenTWw/Bw=="/>
             <sparkle:deltas>
                 <enclosure url="https://morganknutson.github.io/addy-releases/builds/Addy1795126172-1795111199.delta" sparkle:deltaFrom="1795111199" length="3209346" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="zdTjUag02CSnwioz09rjISzhTJcAwpGvwltYPVeydkxI8HPhYlCaRcRf71ZRohqkiXXnClRMt05G6HE2LTFfBQ=="/>
@@ -48,18 +56,6 @@
             <sparkle:deltas>
                 <enclosure url="https://morganknutson.github.io/addy-releases/builds/Addy1795111199-1794809808.delta" sparkle:deltaFrom="1794809808" length="8467278" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="TF1q1lvI+2el1w5fRl+RkKyVqahcDLlhI8CJAsE35Ee90WzOAzCMhb3CmJ/iYDXdWOjEu18MmGwyf8r/w+V/CA=="/>
                 <enclosure url="https://morganknutson.github.io/addy-releases/builds/Addy1795111199-1793936763.delta" sparkle:deltaFrom="1793936763" length="11009454" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="J6yz0vNY8p/kF38lSjMINmN/aQyKPn2aKHS0rVM7Pv1SRaVtY7I2jGYLm/6oz/+CMzxx3PiOTlk22NFCA0pvDA=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.110</title>
-            <pubDate>Sun, 15 Nov 2026 22:35:18 -0800</pubDate>
-            <sparkle:version>1794809808</sparkle:version>
-            <sparkle:shortVersionString>0.110</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://morganknutson.github.io/addy-releases/builds/Addy-0.110.zip" length="69235131" type="application/octet-stream" sparkle:edSignature="QVLDaZVmDkeisGFzXX+Gr2l1VkIPBaVJJ4VDE82NugWDqCwWFd1wf6L21x+q/jbJvfKcRzcT4jOcqO8fvGwmCg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://morganknutson.github.io/addy-releases/builds/Addy1794809808-1793936763.delta" sparkle:deltaFrom="1793936763" length="10622946" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="QWVOr2L1AlJaOA08JZioYIwaNisgV/ckK6qGoOHo3u8ZUGlW6ZuoQxAqrfQUA/NmekOk1EjPoATqfAMSs80eBQ=="/>
-                <enclosure url="https://morganknutson.github.io/addy-releases/builds/Addy1794809808-1793353696.delta" sparkle:deltaFrom="1793353696" length="14808506" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="PXDv83cZOSQoitA5A9UMN1ta13xOdik78RbPFE2rBykXti1jGVFkg1Qm61zgymbX/phe0uDChjXWT2RZcKDoAA=="/>
             </sparkle:deltas>
         </item>
         <item>
