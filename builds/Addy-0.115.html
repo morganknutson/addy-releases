@@ -1,0 +1,53 @@
+<style>
+  body { font-family: -apple-system, sans-serif; font-size: 13px; line-height: 1.5; padding: 12px; }
+  h3 { margin: 0 0 8px; font-size: 14px; }
+  h2 { margin: 0 0 8px; font-size: 12px; }
+  ul { margin: 4px 0; padding-left: 20px; }
+  li { margin: 2px 0; }
+</style>
+<h3>What's New</h3>
+<h2>New Features</h2>
+<ul>
+<li>addy_spawn_sub_agents now returns as soon as the sub-agents launch, so the parent agent can keep working instead of waiting for every child to finish. Each sub-agent&#x27;s result arrives later in the parent&#x27;s chat as a message and wakes the parent if it&#x27;s idle, and the parent can accept the result or send it back for revisions.</li>
+</ul>
+<h2>Bug Fixes</h2>
+<ul>
+<li>Browser tabs that an agent is using no longer stop when you hide their project. A tab keeps running while the agent that owns it is still working, and for five minutes after an agent last uses it, so agents waiting on a page to load or on a long test run in a background project no longer lose the page.</li>
+<li>Fixed many app hangs, including</li>
+</ul>
+<h2>Long chats</h2>
+<ul>
+<li>Saving long chat transcripts, streaming text into chat rows, and completing tool cards in big conversations.</li>
+</ul>
+<h2>Displays</h2>
+<ul>
+<li>Moving the window to another display or waking a display when a pane has many busy background browser tabs.</li>
+</ul>
+<h2>Hidden windows</h2>
+<ul>
+<li>Animations in windows you can&#x27;t see, such as chat button waves and pane strip scrolls and fades, are now skipped so they can&#x27;t stall the app.</li>
+</ul>
+<h2>Theme changes</h2>
+<ul>
+<li>Switching themes.</li>
+</ul>
+<h2>iCloud sync</h2>
+<ul>
+<li>Sending iCloud sync batches.</li>
+</ul>
+<h2>Tests and remote</h2>
+<ul>
+<li>Starting a test run, and checking panes for remote push notifications.</li>
+</ul>
+<h2>Menu bar</h2>
+<ul>
+<li>Building the menu bar&#x27;s agent counts and today&#x27;s pipeline summary.</li>
+</ul>
+<h2>New panes</h2>
+<ul>
+<li>Opening a pane next to hidden panes.</li>
+<li>Finishing onboarding while the display is asleep or locked no longer leaves the workspace hidden until the display wakes.</li>
+<li>When a pane is focused while the display is asleep, the pane strip now scrolls all the way to it instead of stopping partway.</li>
+<li>The toast for a queued continuation message no longer appears before the pane&#x27;s saved terminal state has loaded.</li>
+<li>Fixed a section header staying highlighted after its content scrolled out from under the pointer.</li>
+</ul>

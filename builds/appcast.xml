@@ -3,10 +3,10 @@
     <channel>
         <title>Addy</title>
         <item>
-            <title>0.114</title>
-            <pubDate>Mon, 30 Nov 2026 15:03:46 -0800</pubDate>
-            <sparkle:version>1796078721</sparkle:version>
-            <sparkle:shortVersionString>0.114</sparkle:shortVersionString>
+            <title>0.115</title>
+            <pubDate>Sun, 06 Dec 2026 17:15:25 -0800</pubDate>
+            <sparkle:version>1796605032</sparkle:version>
+            <sparkle:shortVersionString>0.115</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<style>
   body { font-family: -apple-system, sans-serif; font-size: 13px; line-height: 1.5; padding: 12px; }
@@ -16,15 +16,64 @@
   li { margin: 2px 0; }
 </style>
 <h3>What's New</h3>
+<h2>New Features</h2>
+<ul>
+<li>addy_spawn_sub_agents now returns as soon as the sub-agents launch, so the parent agent can keep working instead of waiting for every child to finish. Each sub-agent&#x27;s result arrives later in the parent&#x27;s chat as a message and wakes the parent if it&#x27;s idle, and the parent can accept the result or send it back for revisions.</li>
+</ul>
 <h2>Bug Fixes</h2>
 <ul>
-<li>Fixed hangs and freezes caused by the animated pairing pattern for Addy Mobile. The pattern now stops animating once pairing finishes or the panel closes, and it&#x27;s much lighter to run while on screen, with no visible change to its slow drift.</li>
-<li>Fixed hangs caused by the Remote Access settings page whenever a remote connection opened or closed, even with Settings closed. Paired devices now stay in place and only their &quot;Last connected&quot; times update.</li>
-<li>Fixed a hang in the menu bar usage meter.</li>
-<li>Fixed a hang when pinning a chat or linking it to a pane.</li>
-<li>Fixed a hang in the chat input box when settings synced.</li>
+<li>Browser tabs that an agent is using no longer stop when you hide their project. A tab keeps running while the agent that owns it is still working, and for five minutes after an agent last uses it, so agents waiting on a page to load or on a long test run in a background project no longer lose the page.</li>
+<li>Fixed many app hangs, including</li>
+</ul>
+<h2>Long chats</h2>
+<ul>
+<li>Saving long chat transcripts, streaming text into chat rows, and completing tool cards in big conversations.</li>
+</ul>
+<h2>Displays</h2>
+<ul>
+<li>Moving the window to another display or waking a display when a pane has many busy background browser tabs.</li>
+</ul>
+<h2>Hidden windows</h2>
+<ul>
+<li>Animations in windows you can&#x27;t see, such as chat button waves and pane strip scrolls and fades, are now skipped so they can&#x27;t stall the app.</li>
+</ul>
+<h2>Theme changes</h2>
+<ul>
+<li>Switching themes.</li>
+</ul>
+<h2>iCloud sync</h2>
+<ul>
+<li>Sending iCloud sync batches.</li>
+</ul>
+<h2>Tests and remote</h2>
+<ul>
+<li>Starting a test run, and checking panes for remote push notifications.</li>
+</ul>
+<h2>Menu bar</h2>
+<ul>
+<li>Building the menu bar&#x27;s agent counts and today&#x27;s pipeline summary.</li>
+</ul>
+<h2>New panes</h2>
+<ul>
+<li>Opening a pane next to hidden panes.</li>
+<li>Finishing onboarding while the display is asleep or locked no longer leaves the workspace hidden until the display wakes.</li>
+<li>When a pane is focused while the display is asleep, the pane strip now scrolls all the way to it instead of stopping partway.</li>
+<li>The toast for a queued continuation message no longer appears before the pane&#x27;s saved terminal state has loaded.</li>
+<li>Fixed a section header staying highlighted after its content scrolled out from under the pointer.</li>
 </ul>
 ]]></description>
+            <enclosure url="https://morganknutson.github.io/addy-releases/builds/Addy-0.115.zip" length="69349850" type="application/octet-stream" sparkle:edSignature="4wATI9UN/5i3S6vcjeNOTt/4870R0K0IfC0e+YOoCJOJucLspCnIH+ind9r0YD+TPIDdGbT1MjoRugW85LGBDw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://morganknutson.github.io/addy-releases/builds/Addy1796605032-1796078721.delta" sparkle:deltaFrom="1796078721" length="8908410" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="3b29+w6LRYviNg+C9zdgw6v6Rzf87GRBGRh8imjfrLO7oaA74tJ7JJYAFZSKqfgPoL20Dk1L8BRVQ6Tp9p5kAA=="/>
+                <enclosure url="https://morganknutson.github.io/addy-releases/builds/Addy1796605032-1795211697.delta" sparkle:deltaFrom="1795211697" length="9291494" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="4waYSA1UwhpbThj+Bdx25mrU4E4r7yCM5GizYRJ0RqNh7OxGTv85Y4wCgoR76V+4KJdDgqjD1NInkCBn7TR4Dg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>0.114</title>
+            <pubDate>Mon, 30 Nov 2026 15:03:46 -0800</pubDate>
+            <sparkle:version>1796078721</sparkle:version>
+            <sparkle:shortVersionString>0.114</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://morganknutson.github.io/addy-releases/builds/Addy-0.114.zip" length="69307142" type="application/octet-stream" sparkle:edSignature="R9eUp4Rm6qzvd6t9NXj4XS30EqBCoR3r0pc8V1gsB1qBeb8IuTWnTF7wmrzWAfzpQ+kJCM3eyL/ZXOnt1my8Dw=="/>
             <sparkle:deltas>
                 <enclosure url="https://morganknutson.github.io/addy-releases/builds/Addy1796078721-1795211697.delta" sparkle:deltaFrom="1795211697" length="7595498" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="6EY/Xr0dDrUY0NE4d/YPeK9MWsLbP3jrhxkroLcfVTvQZ7r/zzdmEczb7y1xB2IWCSzXonEMWtL9gD+6B35CDw=="/>
@@ -41,18 +90,6 @@
             <sparkle:deltas>
                 <enclosure url="https://morganknutson.github.io/addy-releases/builds/Addy1795211697-1795126172.delta" sparkle:deltaFrom="1795126172" length="7355066" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="RNrf1yQSe7xVfu8xChBdMt1biDnp3GDMQJ4tBnyN6Co7LAsU5IQN76FHdFDdJLjlf1yF/+couRgklPacFpGfCg=="/>
                 <enclosure url="https://morganknutson.github.io/addy-releases/builds/Addy1795211697-1795111199.delta" sparkle:deltaFrom="1795111199" length="7397290" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="myIlARwVVuzy9C4rOxZMc6yivnzCKoAoar4PqF0pozMpJHgpXyJ3CzY5jP7gOzmqlsb6d/bNpCfBD66vNWe9Aw=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.112</title>
-            <pubDate>Thu, 19 Nov 2026 14:27:40 -0800</pubDate>
-            <sparkle:version>1795126172</sparkle:version>
-            <sparkle:shortVersionString>0.112</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://morganknutson.github.io/addy-releases/builds/Addy-0.112.zip" length="69256523" type="application/octet-stream" sparkle:edSignature="j3Y21ggpHi68UPYdLxaPoWbFFyHWVq+NDbiTru6LuUnXJnRzD2EycNKTg+NZ2jxvuLfC2V3VODKHuCenTWw/Bw=="/>
-            <sparkle:deltas>
-                <enclosure url="https://morganknutson.github.io/addy-releases/builds/Addy1795126172-1795111199.delta" sparkle:deltaFrom="1795111199" length="3209346" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="zdTjUag02CSnwioz09rjISzhTJcAwpGvwltYPVeydkxI8HPhYlCaRcRf71ZRohqkiXXnClRMt05G6HE2LTFfBQ=="/>
-                <enclosure url="https://morganknutson.github.io/addy-releases/builds/Addy1795126172-1794809808.delta" sparkle:deltaFrom="1794809808" length="8583934" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="LWpO6tB+aP44L59Uu8xa9SdxwgBi2Swu+OB7fXkZSyZSaJS6mQZXlfvsF6B+N9EgDgyJLqrr5GjDvLi/jXcaAw=="/>
             </sparkle:deltas>
         </item>
         <item>
